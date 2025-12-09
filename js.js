@@ -15,9 +15,9 @@ function startGame(){
 
 let button=document.querySelectorAll('.btn');
 for(let i=0;i<button.length;i++){
-    // //////
-    if(!start) console.log('game dosent start');
     button[i].addEventListener('click',function(){
+        if(!start) return;
+        
         let buttonId=this.id;
         userSelectPattern.push(buttonId);
 
